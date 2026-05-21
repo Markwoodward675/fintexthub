@@ -1,0 +1,66 @@
+import type { Config } from "tailwindcss";
+
+const config: Config = {
+  content: [
+    "./pages/**/*.{js,ts,jsx,tsx,mdx}",
+    "./components/**/*.{js,ts,jsx,tsx,mdx}",
+    "./app/**/*.{js,ts,jsx,tsx,mdx}",
+  ],
+  theme: {
+    extend: {
+      colors: {
+        primary: {
+          50: '#f0f9ff',
+          100: '#e0f2fe',
+          200: '#bae6fd',
+          300: '#7dd3fc',
+          400: '#38bdf8',
+          DEFAULT: '#0ea5e9',
+          500: '#0ea5e9',
+          600: '#0284c7',
+          700: '#0369a1',
+          foreground: '#ffffff',
+        },
+        secondary: {
+          50: '#f8fafc',
+          100: '#f1f5f9',
+          200: '#e2e8f0',
+          300: '#cbd5e1',
+          400: '#94a3b8',
+          DEFAULT: '#64748b',
+          500: '#64748b',
+          600: '#475569',
+          700: '#334155',
+          foreground: '#0f172a',
+        },
+        accent: {
+          50: '#fdf2f8',
+          100: '#fce7f3',
+          200: '#fbcfe8',
+          300: '#f9a8d4',
+          400: '#f472b6',
+          DEFAULT: '#ec4899',
+          500: '#ec4899',
+          600: '#db2777',
+          700: '#be185d',
+          foreground: '#ffffff',
+        },
+        background: '#f8fafc',
+        foreground: '#1e293b',
+        card: {
+          DEFAULT: '#ffffff',
+          foreground: '#1e293b',
+        },
+        muted: {
+          DEFAULT: '#f1f5f9',
+          foreground: '#64748b',
+        },
+        border: '#e2e8f0',
+        input: '#e2e8f0',
+        ring: '#0ea5e9',
+      },
+    },
+  },
+  plugins: [],
+};
+export default config;
